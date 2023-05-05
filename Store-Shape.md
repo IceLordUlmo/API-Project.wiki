@@ -1,3 +1,4 @@
+<code>
 store = {
   session: {},
   groups: {
@@ -45,3 +46,4 @@ store = {
     },
   },
 };
+</code>
